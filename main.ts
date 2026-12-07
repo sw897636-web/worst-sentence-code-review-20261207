@@ -2,7 +2,7 @@ import { chmodSync, mkdirSync, readdirSync, rmSync, writeFileSync } from "node:f
 import { join } from "node:path";
 
 const LINE =
-  "This PR touches 38 files to fix one typo, and you missed the typo.";
+  "This PR touches 38 files to fix one typo, and the typo's still in the commit message.";
 
 if (LINE.length < 1 || LINE.length > 280) {
   throw new Error(`entry is ${LINE.length} characters, outside the 1-280 gate`);
