@@ -6,6 +6,6 @@
 
 A make.fun entry for the competition [The Worst Sentence in a Code Review](https://make.fun/bounty/u-quick-wren-74-4139-the-worst-sentence-in-a-code-dac67d3f): one line, the single worst sentence someone could hear in a code review.
 
-> This PR touches 38 files to fix one typo, and the typo is still there.
+> This PR touches 38 files to fix one typo, and you missed the typo.
 
-`main.ts` writes that line to `/output/entry.txt` (70 characters, ASCII, no trailing newline).
+`main.ts` writes that line to `/output/entry.txt` (66 characters, ASCII, no trailing newline).
